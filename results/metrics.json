@@ -1,0 +1,105 @@
+{
+  "evaluation": "whole-book holdout; exhaustive non-overlapping sequences; per-book target losses pooled by evaluated token count",
+  "runs": {
+    "bpe": {
+      "checkpoint": "out\\bpe\\best.pt",
+      "checkpoint_step": 20000,
+      "tokenizer": "bpe",
+      "vocab_size": 3072,
+      "parameters": 11876352,
+      "val_loss": 3.8448459755599447,
+      "val_perplexity": 46.751482925349315,
+      "val_bits_per_byte": 1.5196019065649882,
+      "per_book": [
+        {
+          "id": 105,
+          "title": "Persuasion",
+          "loss": 3.977861703209611,
+          "evaluated_tokens": 119296,
+          "book_bytes": 469407,
+          "perplexity": 53.40272118613234,
+          "bits_per_byte": 1.4584802058667887
+        },
+        {
+          "id": 969,
+          "title": "The Tenant of Wildfell Hall",
+          "loss": 3.718594637408358,
+          "evaluated_tokens": 258432,
+          "book_bytes": 956744,
+          "perplexity": 41.206443403178504,
+          "bits_per_byte": 1.4491185601481698
+        },
+        {
+          "id": 550,
+          "title": "Silas Marner",
+          "loss": 3.825738389742429,
+          "evaluated_tokens": 112128,
+          "book_bytes": 402558,
+          "perplexity": 45.86665533353281,
+          "bits_per_byte": 1.5373594506634263
+        },
+        {
+          "id": 27,
+          "title": "Far from the Madding Crowd",
+          "loss": 3.927434923398148,
+          "evaluated_tokens": 228864,
+          "book_bytes": 794805,
+          "perplexity": 50.77656470304082,
+          "bits_per_byte": 1.6315501599185445
+        }
+      ],
+      "train_tokens_seen": 81920000,
+      "training_seconds": 638.1236852000584
+    },
+    "char": {
+      "checkpoint": "out\\char\\best.pt",
+      "checkpoint_step": 20000,
+      "tokenizer": "char",
+      "vocab_size": 145,
+      "parameters": 10752384,
+      "val_loss": 1.1680347905668254,
+      "val_perplexity": 3.2156669658732686,
+      "val_bits_per_byte": 1.6481862683885642,
+      "per_book": [
+        {
+          "id": 105,
+          "title": "Persuasion",
+          "loss": 1.1075792345781361,
+          "evaluated_tokens": 464768,
+          "book_bytes": 469407,
+          "perplexity": 3.0270218082167637,
+          "bits_per_byte": 1.5821075411222858
+        },
+        {
+          "id": 969,
+          "title": "The Tenant of Wildfell Hall",
+          "loss": 1.1312969032009523,
+          "evaluated_tokens": 935040,
+          "book_bytes": 956744,
+          "perplexity": 3.0996738714565546,
+          "bits_per_byte": 1.5950914231988578
+        },
+        {
+          "id": 550,
+          "title": "Silas Marner",
+          "loss": 1.1890126937989387,
+          "evaluated_tokens": 392448,
+          "book_bytes": 402558,
+          "perplexity": 3.2838374532764427,
+          "bits_per_byte": 1.6723019204216305
+        },
+        {
+          "id": 27,
+          "title": "Far from the Madding Crowd",
+          "loss": 1.2381036308799724,
+          "evaluated_tokens": 773760,
+          "book_bytes": 794805,
+          "perplexity": 3.4490665557374096,
+          "bits_per_byte": 1.7389104624297886
+        }
+      ],
+      "train_tokens_seen": 81920000,
+      "training_seconds": 674.0521281999536
+    }
+  }
+}

@@ -1,0 +1,10 @@
+.venv/
+out/
+data/raw/
+data/clean/
+data/cache/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+.DS_Store

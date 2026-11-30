@@ -1,0 +1,20 @@
+{
+  "bpe": {
+    "tokenizer": "bpe",
+    "vocab_size": 3072,
+    "train_tokens": 7005957,
+    "val_tokens": 718957,
+    "train_bytes_per_token": 3.627609047557671,
+    "fit_seconds": 156.6317008000333,
+    "fit_bytes": 4000000
+  },
+  "char": {
+    "tokenizer": "char",
+    "vocab_size": 145,
+    "train_tokens": 24895273,
+    "val_tokens": 2566230,
+    "train_bytes_per_token": 1.0208714320987764,
+    "fit_seconds": 156.6317008000333,
+    "fit_bytes": 4000000
+  }
+}

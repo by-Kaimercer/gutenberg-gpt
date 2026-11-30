@@ -1,0 +1,302 @@
+[
+  {
+    "id": 1342,
+    "title": "Pride and Prejudice",
+    "author": "Jane Austen",
+    "url": "https://mirror.cs.odu.edu/gutenberg-epub/1342/pg1342.txt",
+    "split": "train",
+    "raw_bytes": 772386,
+    "clean_bytes": 737914,
+    "sha256": "ec5006ab5edb21cf0ee304712665ef03a8a96bc5ef2e8bb70877dca86973d79c"
+  },
+  {
+    "id": 161,
+    "title": "Sense and Sensibility",
+    "author": "Jane Austen",
+    "url": "https://mirror.cs.odu.edu/gutenberg-epub/161/pg161.txt",
+    "split": "train",
+    "raw_bytes": 712852,
+    "clean_bytes": 680409,
+    "sha256": "b357d9b15410fa3e58ce91405727ce41450532a4f501f35df931a7f85e1fb1bb"
+  },
+  {
+    "id": 158,
+    "title": "Emma",
+    "author": "Jane Austen",
+    "url": "https://mirror.cs.odu.edu/gutenberg-epub/158/pg158.txt",
+    "split": "train",
+    "raw_bytes": 933709,
+    "clean_bytes": 897480,
+    "sha256": "17df39a0375ebac2959aef48ab763bd68f69557a6004aede94d43cc91e04b85a"
+  },
+  {
+    "id": 105,
+    "title": "Persuasion",
+    "author": "Jane Austen",
+    "url": "https://mirror.cs.odu.edu/gutenberg-epub/105/pg105.txt",
+    "split": "val",
+    "raw_bytes": 497555,
+    "clean_bytes": 469407,
+    "sha256": "363b7657367596bb3bab9cf4a5878422d3104832418c540d38d545279ad8d66b"
+  },
+  {
+    "id": 121,
+    "title": "Northanger Abbey",
+    "author": "Jane Austen",
+    "url": "https://mirror.cs.odu.edu/gutenberg-epub/121/pg121.txt",
+    "split": "train",
+    "raw_bytes": 468036,
+    "clean_bytes": 440229,
+    "sha256": "90b5c714851bd45957871b9efe30ccfb0c7df0acc9a73c4eb7735aadbc89711c"
+  },
+  {
+    "id": 141,
+    "title": "Mansfield Park",
+    "author": "Jane Austen",
+    "url": "https://mirror.cs.odu.edu/gutenberg-epub/141/pg141.txt",
+    "split": "train",
+    "raw_bytes": 929142,
+    "clean_bytes": 893690,
+    "sha256": "74590df7cef7953789113ee5dfe2886b290a724ea509f9a1286140c52baa2999"
+  },
+  {
+    "id": 98,
+    "title": "A Tale of Two Cities",
+    "author": "Charles Dickens",
+    "url": "https://mirror.cs.odu.edu/gutenberg-epub/98/pg98.txt",
+    "split": "train",
+    "raw_bytes": 807197,
+    "clean_bytes": 771503,
+    "sha256": "d614b101548dd9271afa7f63f0899640cf0b91ccf3daae0ac46e5bf09d62105c"
+  },
+  {
+    "id": 1400,
+    "title": "Great Expectations",
+    "author": "Charles Dickens",
+    "url": "https://mirror.cs.odu.edu/gutenberg-epub/1400/pg1400.txt",
+    "split": "train",
+    "raw_bytes": 1058204,
+    "clean_bytes": 1018009,
+    "sha256": "b8ed36381a778163bb64691e827e629dbccead1f978f66a2d033e1a018a5a3cf"
+  },
+  {
+    "id": 730,
+    "title": "Oliver Twist",
+    "author": "Charles Dickens",
+    "url": "https://mirror.cs.odu.edu/gutenberg-epub/730/pg730.txt",
+    "split": "train",
+    "raw_bytes": 955858,
+    "clean_bytes": 917255,
+    "sha256": "bd74c7181288de82a2ad726dbb267abee316173cefe9f412563c73bd56049213"
+  },
+  {
+    "id": 766,
+    "title": "David Copperfield",
+    "author": "Charles Dickens",
+    "url": "https://mirror.cs.odu.edu/gutenberg-epub/766/pg766.txt",
+    "split": "train",
+    "raw_bytes": 2033321,
+    "clean_bytes": 1975229,
+    "sha256": "58d9656b4201ae294770edfe654c5abc81d096cf02cecc8469361aed0b0ce366"
+  },
+  {
+    "id": 1023,
+    "title": "Bleak House",
+    "author": "Charles Dickens",
+    "url": "https://mirror.cs.odu.edu/gutenberg-epub/1023/pg1023.txt",
+    "split": "train",
+    "raw_bytes": 2044802,
+    "clean_bytes": 1985097,
+    "sha256": "4690f2d6ded2ebc6715bd11a009fd635b9b0be411dfe6bbe583a9d55437ed42b"
+  },
+  {
+    "id": 967,
+    "title": "Nicholas Nickleby",
+    "author": "Charles Dickens",
+    "url": "https://mirror.cs.odu.edu/gutenberg-epub/967/pg967.txt",
+    "split": "train",
+    "raw_bytes": 1951140,
+    "clean_bytes": 1894144,
+    "sha256": "abb2dc70fd598f61512dda64e106c2e843f1a709ce359e20bf4b2411df96b7dc"
+  },
+  {
+    "id": 1260,
+    "title": "Jane Eyre",
+    "author": "Charlotte Bronte",
+    "url": "https://mirror.cs.odu.edu/gutenberg-epub/1260/pg1260.txt",
+    "split": "train",
+    "raw_bytes": 1084803,
+    "clean_bytes": 1043963,
+    "sha256": "a535895cbb7c9bd50f8ae3f30e001ac5c0f25ce5925d61e6277e2a597102d6ca"
+  },
+  {
+    "id": 768,
+    "title": "Wuthering Heights",
+    "author": "Emily Bronte",
+    "url": "https://mirror.cs.odu.edu/gutenberg-epub/768/pg768.txt",
+    "split": "train",
+    "raw_bytes": 693819,
+    "clean_bytes": 661711,
+    "sha256": "6ed5d10a515e2e025b0941dbccf22f291b2212a22226b3c2e442ce27ba93d71a"
+  },
+  {
+    "id": 969,
+    "title": "The Tenant of Wildfell Hall",
+    "author": "Anne Bronte",
+    "url": "https://mirror.cs.odu.edu/gutenberg-epub/969/pg969.txt",
+    "split": "val",
+    "raw_bytes": 995080,
+    "clean_bytes": 956744,
+    "sha256": "a60651f7c6f594f2fcaa04df6dfafee9fde0b36e57609eb2f1d214477a92fcfa"
+  },
+  {
+    "id": 9182,
+    "title": "Villette",
+    "author": "Charlotte Bront\u00eb",
+    "url": "https://mirror.cs.odu.edu/gutenberg-epub/9182/pg9182.txt",
+    "split": "train",
+    "raw_bytes": 1153758,
+    "clean_bytes": 1112774,
+    "sha256": "31816e4d475820d97b4acbb4c348c60529ad91bc3308ac4a0be55af19dd1ec25"
+  },
+  {
+    "id": 145,
+    "title": "Middlemarch",
+    "author": "George Eliot",
+    "url": "https://mirror.cs.odu.edu/gutenberg-epub/145/pg145.txt",
+    "split": "train",
+    "raw_bytes": 1865684,
+    "clean_bytes": 1812691,
+    "sha256": "db33091e5dfb388041d13c5037409b0b08833628d3b06c24ab7fd9f522249923"
+  },
+  {
+    "id": 550,
+    "title": "Silas Marner",
+    "author": "George Eliot",
+    "url": "https://mirror.cs.odu.edu/gutenberg-epub/550/pg550.txt",
+    "split": "val",
+    "raw_bytes": 429296,
+    "clean_bytes": 402558,
+    "sha256": "c3dcfe198b6cd2cab2dfe794619d200d838fe91e51a98b98896aafcc257c311f"
+  },
+  {
+    "id": 6688,
+    "title": "The Mill on the Floss",
+    "author": "George Eliot",
+    "url": "https://mirror.cs.odu.edu/gutenberg-epub/6688/pg6688.txt",
+    "split": "train",
+    "raw_bytes": 1212404,
+    "clean_bytes": 1171361,
+    "sha256": "cb1c299aaa2fd0a5c57de5c5a5663f729447d259bf82ea3fa8f0cbb98fdcd2da"
+  },
+  {
+    "id": 507,
+    "title": "Adam Bede",
+    "author": "George Eliot",
+    "url": "https://mirror.cs.odu.edu/gutenberg-epub/507/pg507.txt",
+    "split": "train",
+    "raw_bytes": 1228196,
+    "clean_bytes": 1187757,
+    "sha256": "dc611ac798881e6a5a7750d1737226a9f41d191dd4d699ad5ae16d3bc8bd351b"
+  },
+  {
+    "id": 110,
+    "title": "Tess of the d'Urbervilles",
+    "author": "Thomas Hardy",
+    "url": "https://mirror.cs.odu.edu/gutenberg-epub/110/pg110.txt",
+    "split": "train",
+    "raw_bytes": 895508,
+    "clean_bytes": 858399,
+    "sha256": "14da30484f26d4c97e794019907c885f10af586065f0f470c6b2986448bc5b0b"
+  },
+  {
+    "id": 153,
+    "title": "Jude the Obscure",
+    "author": "Thomas Hardy",
+    "url": "https://mirror.cs.odu.edu/gutenberg-epub/153/pg153.txt",
+    "split": "train",
+    "raw_bytes": 858807,
+    "clean_bytes": 821790,
+    "sha256": "9feaf8f37d1de944a53bd8416df72444eae7f4061b59350360ed9567eebdc35f"
+  },
+  {
+    "id": 27,
+    "title": "Far from the Madding Crowd",
+    "author": "Thomas Hardy",
+    "url": "https://mirror.cs.odu.edu/gutenberg-epub/27/pg27.txt",
+    "split": "val",
+    "raw_bytes": 831213,
+    "clean_bytes": 794805,
+    "sha256": "e2597ae602a7c6b2dfc63d9b93701c7ed2d4b53c05938a170b87ec19a51de9b1"
+  },
+  {
+    "id": 122,
+    "title": "The Return of the Native",
+    "author": "Thomas Hardy",
+    "url": "https://mirror.cs.odu.edu/gutenberg-epub/122/pg122.txt",
+    "split": "train",
+    "raw_bytes": 838950,
+    "clean_bytes": 802437,
+    "sha256": "99ad02eb8013c33bdf0a4566386c466f1a30ae979e1512c87a1396b1a6db3de3"
+  },
+  {
+    "id": 143,
+    "title": "The Mayor of Casterbridge",
+    "author": "Thomas Hardy",
+    "url": "https://mirror.cs.odu.edu/gutenberg-epub/143/pg143.txt",
+    "split": "train",
+    "raw_bytes": 700364,
+    "clean_bytes": 667441,
+    "sha256": "f13ad5aeedc6b59cda992a715ef2e1d664375024735d3c0168b1ecfe6fd2019c"
+  },
+  {
+    "id": 482,
+    "title": "The Woodlanders",
+    "author": "Thomas Hardy",
+    "url": "https://mirror.cs.odu.edu/gutenberg-epub/482/pg482.txt",
+    "split": "train",
+    "raw_bytes": 808537,
+    "clean_bytes": 773705,
+    "sha256": "8d9d6f9e11f010056954497c9337d2be5af4e2284cb660d7068a483f6c5096c6"
+  },
+  {
+    "id": 84,
+    "title": "Frankenstein",
+    "author": "Mary Shelley",
+    "url": "https://mirror.cs.odu.edu/gutenberg-epub/84/pg84.txt",
+    "split": "train",
+    "raw_bytes": 448885,
+    "clean_bytes": 421536,
+    "sha256": "bde72e6909fb0caebf375b81f7a63140d2b6ffab49a473c670a498dee96934a8"
+  },
+  {
+    "id": 174,
+    "title": "The Picture of Dorian Gray",
+    "author": "Oscar Wilde",
+    "url": "https://mirror.cs.odu.edu/gutenberg-epub/174/pg174.txt",
+    "split": "train",
+    "raw_bytes": 465814,
+    "clean_bytes": 437456,
+    "sha256": "aa8346331b9532dab86d8ab25a4a4ad598dc1c79e7ec2ed66157db9881861236"
+  },
+  {
+    "id": 345,
+    "title": "Dracula",
+    "author": "Bram Stoker",
+    "url": "https://mirror.cs.odu.edu/gutenberg-epub/345/pg345.txt",
+    "split": "train",
+    "raw_bytes": 890348,
+    "clean_bytes": 855074,
+    "sha256": "27ff3ad852dccfe9edc06a56b7f5936520148f66bf358ab2e229a576cd076c1b"
+  },
+  {
+    "id": 1661,
+    "title": "The Adventures of Sherlock Holmes",
+    "author": "Arthur Conan Doyle",
+    "url": "https://mirror.cs.odu.edu/gutenberg-epub/1661/pg1661.txt",
+    "split": "train",
+    "raw_bytes": 607606,
+    "clean_bytes": 575794,
+    "sha256": "a4866cc751985c68a8dec9753cc5afc4f5c7da0332f1be320e053ae8d19a7c71"
+  }
+]
